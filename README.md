@@ -24,9 +24,9 @@ cd Robust-DAPS
 
 From the [link](https://drive.google.com/drive/folders/1bcWh3XuQzdct4-UPTrIX-lvs47OiLaOM), download the checkpoint "celebahq_p2.pt" and paste it to ./models/;
 
-From the [link](https://drive.google.com/drive/folders/1RMLqG_c7tWVzQlQrFA8bL0rRGQrEmPEh?usp=drive_link), download the checkpoint "ffhq_10m.pt" and paste it to ./models/;
+From the [link](https://drive.google.com/drive/folders/1jElnRoFv7b31fG0v6pTSQkelbSX3xGZh), download the checkpoint "ffhq_10m.pt" and paste it to ./models/;
 
-From the [link](https://drive.google.com/drive/folders/1RMLqG_c7tWVzQlQrFA8bL0rRGQrEmPEh?usp=drive_link), download the checkpoint "imagenet256.pt" and paste it to ./models/;
+From the [link](https://drive.google.com/drive/folders/1jElnRoFv7b31fG0v6pTSQkelbSX3xGZh), download the checkpoint "imagenet256.pt" and paste it to ./models/;
 ```
 mkdir models
 mv {DOWNLOAD_DIR}/celebahq_p2.pt ./models/celebahq_p2.pt
